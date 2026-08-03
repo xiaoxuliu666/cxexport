@@ -1,0 +1,6 @@
+# 导出输出目录
+exports/
+
+# Python
+__pycache__/
+*.pyc
